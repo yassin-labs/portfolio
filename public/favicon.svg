@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yassin Labs">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5abff"/>
+      <stop offset="1" stop-color="#5359ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0a0b10"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M18 17 L32 34 L46 17 M32 34 V50" fill="none" stroke="url(#g)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="17" r="4" fill="#0a0b10" stroke="#a5abff" stroke-width="3"/>
+  <circle cx="46" cy="17" r="4" fill="#0a0b10" stroke="#a5abff" stroke-width="3"/>
+  <circle cx="32" cy="50" r="4" fill="#0a0b10" stroke="#a5abff" stroke-width="3"/>
+</svg>
